@@ -1,18 +1,28 @@
+# Virtual environment
+.venv/
+
+# Generated outputs
 GENERATED_OUTPUTS/
 Input_Word/
 Output/
 Output_Word/
+
+# Sensitive / data folders
 Patients/
 Placeholders JSON/
+
+# Templates
 Templates_V2/
+
+# Excel / data files
 Core_CSP_gene_summary_Updated.xlsx
 
+# Python cache
 __pycache__/
 *.pyc
-venv/
-.venv/
 
+# OS / editor junk
 .idea/
-Thumbs.db
 .DS_Store
+Thumbs.db
 *.lnk
