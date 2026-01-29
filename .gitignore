@@ -1,0 +1,18 @@
+GENERATED_OUTPUTS/
+Input_Word/
+Output/
+Output_Word/
+Patients/
+Placeholders JSON/
+Templates_V2/
+Core_CSP_gene_summary_Updated.xlsx
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+.idea/
+Thumbs.db
+.DS_Store
+*.lnk

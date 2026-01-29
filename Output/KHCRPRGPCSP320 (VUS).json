@@ -1,0 +1,33 @@
+{
+    "VARIANT INTERPRETATION_1": "The missense variant NM_025137.4(SPG11):c.6877C>T (p.Arg2293Trp) has not been reported previously as a pathogenic variant nor as a benign variant, to our knowledge. The p.Arg2293Trp variant is observed in 340/91,058 (0.3734%) alleles from individuals of gnomAD  v4 SouthAsian background in gnomAD  v4 All, which is greater than expected for the disorder. There is a moderate  physicochemical difference between arginine and tryptophan. The p.Arg2293Trp missense variant is predicted to be damaging by both SIFT and PolyPhen2. The nucleotide c.6877 in SPG11 is predicted conserved by GERP++ and PhyloP across 100 vertebrates.  For these reasons, this variant has been classified as Uncertain Significance.",
+    "table_1": [
+        {
+            "Gene & Transcript_1": "SPG11 NM_025137.4",
+            "Variant_1": "p.Arg2293Trp",
+            "Inheritance_1": "Recessive",
+            "Disorder_1": "Hereditary spastic paraplegia 11",
+            "Criteria_1": "BS1, PP3",
+            "Classification_1": "Uncertain significance"
+        },
+        {
+            "Location_1": "Exon 38",
+            "Allele State_1": "Heterozygous",
+            "gnomAD  v4 SouthAsian Allele Frequency_1": "340/91058 (0.37%)"
+        },
+        {
+            "Genomic Position_1": "g.44565976G>A",
+            "NGS Reads Supporting Change_1": "49.30% (35 of 71)"
+        }
+    ],
+    "Gene_1": "SPG11 NM_025137.4 \n(chr15: \ng.44565976G>A)",
+    "Exon_1": "Exon 38",
+    "Variant Details\n(Allele Depth/ Allele Frequency)_1": "c.6877C>T\np.Arg2293Trp\n49.30% (35 of 71)",
+    "Type of variant_1": "",
+    "Zygosity_1": "Heterozygous",
+    "Variant Classification_1": "Uncertain significance",
+    "OMIM Phenotype_1": "Hereditary spastic paraplegia 11",
+    "Inheritance Pattern_1": "Recessive",
+    "1X": "98.02%",
+    "20X": "95.91%",
+    "section_text_under_heading": "One uncertain significance variant in SPG11 was identified in this individual. No other variants of relevance to the indication were identified. Please see below for more detailed variant information."
+}

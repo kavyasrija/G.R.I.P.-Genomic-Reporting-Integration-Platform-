@@ -1,0 +1,33 @@
+{
+    "VARIANT INTERPRETATION_1": "The stop gained NM_000298.6(PKLR):c.1444C>T (p.Gln482Ter) has not been reported previously as a pathogenic variant nor as a benign variant, to our knowledge. The p.Gln482Ter variant is novel (not in any individuals) in gnomAD  v4 All. The p.Gln482Ter variant is novel (not in any individuals) in 1kG All. This variant is predicted to cause loss of normal protein function through protein truncation. This variant is a stop gained variant which occurs in an exon of PKLR upstream of where nonsense mediated decay is predicted to occur. There are 10 downstream pathogenic loss of function variants, with the furthest variant being 77 residues downstream of this variant. This indicates that the region is critical to protein function. The p.Gln482Ter variant is a loss of function variant in the gene PKLR, which is intolerant of Loss of Function variants, as indicated by the presence of existing pathogenic loss of function variant NM_000298.6:c.101-1G>A and 31 others.  For these reasons, this variant has been classified as Likely Pathogenic.",
+    "table_1": [
+        {
+            "Gene & Transcript_1": "PKLR NM_000298.6",
+            "Variant_1": "p.Gln482Ter",
+            "Inheritance_1": "Recessive",
+            "Disorder_1": "Pyruvate kinase deficiency",
+            "Criteria_1": "PM2, PVS1",
+            "Classification_1": "Likely pathogenic"
+        },
+        {
+            "Location_1": "Exon 10",
+            "Allele State_1": "Homozygous",
+            "gnomAD  v4 All (Novel) Allele Frequency_1": "Novel"
+        },
+        {
+            "Genomic Position_1": "g.155291930G>A",
+            "NGS Reads Supporting Change_1": "100.00% (34 of 34)"
+        }
+    ],
+    "Gene_1": "PKLR NM_000298.6 \n(chr1: \ng.155291930G>A)",
+    "Exon_1": "Exon 10",
+    "Variant Details\n(Allele Depth/ Allele Frequency)_1": "c.1444C>T\np.Gln482Ter\n100.00% (34 of 34)",
+    "Type of variant_1": "",
+    "Zygosity_1": "Homozygous",
+    "Variant Classification_1": "Likely pathogenic",
+    "OMIM Phenotype_1": "Pyruvate kinase deficiency",
+    "Inheritance Pattern_1": "Recessive",
+    "1X": "98.02%",
+    "20X": "94.96%",
+    "section_text_under_heading": "One likely pathogenic variant in PKLR was identified in this individual. No other variants of relevance to the indication were identified. Please see below for more detailed variant information."
+}

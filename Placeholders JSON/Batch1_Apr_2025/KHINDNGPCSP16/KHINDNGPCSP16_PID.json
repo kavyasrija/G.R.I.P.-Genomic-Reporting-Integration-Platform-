@@ -1,0 +1,17 @@
+{
+
+  "Samplecode": "KHINDNGPCSP16",
+  "PName": "Troyee Benerjee",
+  "Age_Years": "16Y",
+  "Age_Months": null,
+  "Age_Days": null,
+  "Gender": "Female",
+  "HospitalID": "25010059182",
+  "SampleRecDate": "5-Apr-2025",
+  "Sample_Type": "Whole Blood",
+  "Mean Sequencing Depth": 114,
+  "Overall Alignment Rate": 99.96,
+  "Q30 Score": 93.67,
+  "Overall Data Generated": 4.0,
+  "Exp Del Date": "19-Apr-2025"
+}
